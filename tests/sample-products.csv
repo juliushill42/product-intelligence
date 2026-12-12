@@ -1,0 +1,4 @@
+external_id,brand,title,model,variant,gtin,mpn,currency,price_cents,product_url
+sku-001,Acme,Wireless Headphones,H100,Black,,,USD,7999,
+sku-002,Acme,Wireless Headphones,H100,Black,,,USD,7499,
+sku-003,Acme,Wireless Headphones,H100,White,,,USD,7799,

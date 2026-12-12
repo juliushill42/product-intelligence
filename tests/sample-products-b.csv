@@ -1,0 +1,3 @@
+external_id,brand,title,model,variant,gtin,mpn,currency,price_cents,product_url
+sku-b1,Acme,Wireless Headphones,H100,black,,,USD,7299,
+sku-b2,Zeta,Studio Monitor,Z9,,5012345678900,,USD,24999,

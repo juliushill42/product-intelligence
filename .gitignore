@@ -1,0 +1,16 @@
+# local state
+data/
+builds/
+logs/
+receipts/
+*.db
+*.db-wal
+*.db-shm
+*.pid
+BUILD-RECEIPT.txt
+
+# secrets
+.env
+.env.*
+*.pem
+*.key
